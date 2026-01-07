@@ -1,0 +1,26 @@
+{
+  "name": "capstone-project-5",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/NaderAlameddine/Book-notes#readme",
+  "bugs": {
+    "url": "https://github.com/NaderAlameddine/Book-notes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NaderAlameddine/Book-notes.git"
+  },
+  "license": "ISC",
+  "author": "Nader Alameddine",
+  "type": "module.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {}
+}
